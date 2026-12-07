@@ -1,0 +1,9 @@
+_build/node_modules/
+_build/fr/
+_build/gen/*
+!_build/gen/imgdims.json
+_build/pub*.json
+*.tmp
+~ai-*.tmp
+Thumbs.db
+desktop.ini

@@ -1,0 +1,34 @@
+/* PROPUESTA "sobrio" — solo páginas interiores (no toca la home) */
+/* 1. Títulos: mismo tipo, menos peso y menos ancho */
+.is-inner .pgh__t{font-weight:600!important;font-stretch:100%!important;font-size:clamp(38px,4.1vw,66px)!important;line-height:1.04;letter-spacing:-.02em}
+.is-inner .h2,.is-inner .intro__t,.is-inner .pill3 h2{font-weight:600!important;font-stretch:100%!important;letter-spacing:-.015em}
+.is-inner .h2{font-size:clamp(30px,3vw,48px)!important;line-height:1.06}
+.is-inner .intro--ph .intro__t{font-size:clamp(28px,2.8vw,44px)!important;line-height:1.12}
+/* 2. Encabezado: sin palabra fantasma, brillo suave, menos alto */
+.is-inner .pgh__ghost{display:none}
+.is-inner .pgh__bg .glow{opacity:.35}
+@media(min-width:1001px){.is-inner .pgh{min-height:min(70svh,660px)}}
+/* 3. Ritmo claro/oscuro en Nosotros: intro + pilares sobre fondo claro */
+.is-inner .intro,.is-inner .pill3{background:var(--paper);color:var(--ink);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax)}
+.is-inner .intro__p{color:rgba(6,23,27,.68)}
+.is-inner .pill3{border-top-color:rgba(6,23,27,.14)}
+.is-inner .pill3__i+.pill3__i{border-left-color:rgba(6,23,27,.14)}
+.is-inner .pill3 p:last-child{color:rgba(6,23,27,.68)}
+.is-inner .pill3__n{color:var(--teal-d)}
+/* 4. Iconos de línea planos (sin esfera ni vidrio); los orbes flotantes se quedan */
+.is-inner .gi:not(.orb .gi)::before{display:none}
+.is-inner .gi:not(.orb .gi)::after{background:transparent;border:1px solid rgba(0,179,165,.45);border-radius:12px;box-shadow:none}
+.is-inner .gi:not(.orb .gi) svg{stroke:var(--teal);stroke-width:1.5}
+.is-inner .gi--l:not(.orb .gi) svg{stroke:var(--teal-d)}
+.is-inner .gi:not(.orb .gi) svg .a{stroke:currentColor;opacity:.9}
+/* 5. Cifras más ligeras */
+.is-inner .num__v{font-weight:500;font-stretch:100%;font-size:clamp(40px,4.4vw,70px)}
+/* 6. Pie: palabra gigante más discreta */
+.is-inner .ftr__word{font-size:5.6vw;font-weight:700;font-stretch:120%;opacity:.55}
+/* 7. Todos los subtítulos de tarjetas y bloques con el mismo tono sobrio */
+.is-inner main :is(h2,h3,h4){font-weight:600!important;font-stretch:100%!important;letter-spacing:-.01em}
+.is-inner .ftr__word{line-height:1.2;padding:1.4vw 0 1.6vw;opacity:.5}
+.is-inner .intro .tag{color:var(--teal-d)}.is-inner .intro .tag::after{background:rgba(6,23,27,.2)}
+.is-inner :is(h2,h3,h4):not(.mono):not(.tag),.is-inner .sv__t{font-weight:600!important;font-stretch:100%!important;letter-spacing:-.01em}
+.is-inner .arth__t{font-weight:600!important;font-stretch:100%!important;letter-spacing:-.02em}
+@media(min-width:901px){.is-inner .arth__t{font-size:clamp(34px,3.5vw,56px)!important;line-height:1.06}}

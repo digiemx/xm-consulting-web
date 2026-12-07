@@ -1,0 +1,40 @@
+Fotos CC0 (dominio público): WordPress Photo Directory (pd.w.org) y StockSnap vía Openverse. Uso libre sin atribución.
+torres-vidrio.jpg  https://pd.w.org/2025/11/5456906ea522ea4f8.54963396.jpeg
+torres-cielo.jpg  https://pd.w.org/2025/11/8936905b0cad67c41.16770630.jpg
+torres-gemelas.jpg  https://pd.w.org/2025/10/6568eb93eb93d231.31510314.jpg
+cdmx-chapultepec.jpg  https://pd.w.org/2026/10/6366accf2a12c5749.29818988.jpeg
+cdmx-bellas-artes.jpg  https://pd.w.org/2026/07/9486a4f17e31d9b30.42410913.jpeg
+sala-juntas.jpg  https://pd.w.org/2023/11/5676566d1e2e06999.78959447.jpg
+sala-consejo.jpg  https://pd.w.org/2022/02/94461fd10a129ab21.38582480.jpg
+apreton.jpg  https://pd.w.org/2023/02/70963db0eb9162254.32407587.jpeg
+reunion-ventana.jpg  https://cdn.stocksnap.io/img-thumbs/960w/SKBXLJOILI.jpg
+equipo-laptop.jpg  https://cdn.stocksnap.io/img-thumbs/960w/SSKSJIBMMP.jpg
+equipo-analiza.jpg  https://cdn.stocksnap.io/img-thumbs/960w/DUXISHKTT3.jpg
+equipo-cenital.jpg  https://cdn.stocksnap.io/img-thumbs/960w/FRU4Y0OBEY.jpg
+ejecutiva.jpg  https://cdn.stocksnap.io/img-thumbs/960w/JQCQP5J6LP.jpg
+socios.jpg  https://cdn.stocksnap.io/img-thumbs/960w/HWLNQD65VR.jpg
+documento-firmado.jpg  https://cdn.stocksnap.io/img-thumbs/960w/UP9J4EZYNJ.jpg
+graficas.jpg  https://cdn.stocksnap.io/img-thumbs/960w/PHE63L27S6.jpg
+manos-acuerdo.jpg  https://cdn.stocksnap.io/img-thumbs/960w/J5LXKNDREC.jpg
+equipo-mesa.jpg  https://cdn.stocksnap.io/img-thumbs/960w/IS1XRUWYW4.jpg
+calculadora-firma.jpg  https://stocksnap.io/photo/RFVHCUGML3
+revision-documentos.jpg  https://stocksnap.io/photo/Y01VDYAX63
+laptop-analitica.jpg  https://stocksnap.io/photo/RCFX768X06
+archiveros-rojos.jpg  https://stocksnap.io/photo/6RHKEELJ8F
+firma-laptop.jpg  https://stocksnap.io/photo/RRJH1KMRMW
+Pexels (licencia Pexels: uso libre sin atribución):
+calculadora-reporte.jpg  https://www.pexels.com/photo/6801682/
+formularios-revision.jpg  https://www.pexels.com/photo/6929003/
+tablet-tablero.jpg  https://www.pexels.com/photo/106344/
+expedientes.jpg  https://www.pexels.com/photo/3927131/
+firma-contrato.jpg  https://www.pexels.com/photo/261621/
+
+pexels-29116942-angel.jpg  https://www.pexels.com/photo/29116942/  (Ángel de la Independencia, Nosotros intro, reemplaza Bellas Artes)
+
+4990531 equipo-trabajo (Nosotros hero) https://www.pexels.com/photo/4990531/
+5816285 consultor-cliente (Contacto hero) https://www.pexels.com/photo/5816285/
+
+v11 (CDMX, Reforma): 20770959 -> torres-vidrio, 12253321 -> torres-cielo, 12205460 -> torres-gemelas (Pexels)
+v11 (gente latina): 7648019 -> equipo-trabajo, 7580849 -> consultor-cliente, 7654401 -> equipo-mesa (Pexels)
+v12 (equipo mexicano, misma sesión): 8853399 -> equipo-trabajo, 8853389 -> consultor-cliente, 8853390 -> equipo-mesa (Pexels)
+v14 (sin personas): 9300730 -> equipo-trabajo, 8112185 -> consultor-cliente, 5444195 -> equipo-mesa, 17018372 -> manos-acuerdo, 33175667 -> calculadora-reporte (Pexels)
